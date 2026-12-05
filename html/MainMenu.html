@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Key Storage</title>
+    <link rel="stylesheet" href="../css/MainMenu.css" />
+  </head>
+
+  <body>
+    <div class="header">
+        <img id="logo" src="../pic/logo.png" alt="Key Storage Logo" />
+      <h2 id="Brand">Key Storage</h2>
+    </div>
+
+    <div class="page-layout">
+      <aside id="Aside">
+        <nav class="aside-nav">
+          <button id="view_button" class="active" type="button">View</button>
+          <button id="account_button" type="button">Account</button>
+          <button id="logout_button" type="button">Logout</button>
+        </nav>
+      </aside>
+
+      <main class="Main">
+        <button class="content-box" type="button" aria-label="Add item">
+          <span class="plus-button">+</span>
+        </button>
+        <section id="account-view" hidden aria-labelledby="account-title">
+          <h2 id="account-title">Edit account</h2>
+          <div id="account-fields">
+            <label for="account-display-name">Display name</label>
+            <input id="account-display-name" type="text" />
+
+            <label for="account-email">Email address</label>
+            <input id="account-email" type="email" />
+
+            <button class="save-button" type="button">Save changes</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal-backdrop" id="item-modal" hidden>
+      <section class="item-modal" role="dialog" aria-modal="true" aria-labelledby="item-modal-title">
+        <button class="modal-close" type="button" aria-label="Close">&times;</button>
+        <h2 id="item-modal-title">Add item</h2>
+
+        <form id="item-form">
+          <label for="item-name">Name</label>
+          <input id="item-name" name="name" type="text" placeholder="Website or app name" required />
+
+          <label for="item-username">Username or email</label>
+          <input id="item-username" name="username" type="text" autocomplete="username" />
+
+          <label for="item-password">Password</label>
+          <input id="item-password" name="password" type="password" autocomplete="new-password" required />
+
+          <label for="item-url">Website</label>
+          <input id="item-url" name="url" type="url" placeholder="https://example.com" />
+
+          <label for="item-notes">Notes</label>
+          <textarea id="item-notes" name="notes" rows="3"></textarea>
+
+          <div class="modal-actions">
+            <button class="cancel-button" type="button">Cancel</button>
+            <button class="save-button" type="submit">Save</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <div class="modal-backdrop" id="details-modal" hidden>
+      <section class="item-modal" role="dialog" aria-modal="true" aria-labelledby="details-title">
+        <button class="modal-close details-close" type="button" aria-label="Close">&times;</button>
+        <h2 id="details-title"></h2>
+        <dl class="item-details">
+          <dt>Username</dt>
+          <dd id="details-username"></dd>
+          <dt>Password</dt>
+          <dd id="details-password"></dd>
+          <dt>URL</dt>
+          <dd id="details-url"></dd>
+          <dt>Notes</dt>
+          <dd id="details-notes"></dd>
+        </dl>
+      </section>
+    </div>
+
+    <div id="footer">
+      <p>&copy; 2026 Key Storage. All rights reserved.</p>
+    </div>
+    <script src="../js/login/MainMenu.js" defer></script>
+</body>
+</html>

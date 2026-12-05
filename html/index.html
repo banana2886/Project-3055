@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in | Key Storage</title>
+    <link rel="stylesheet" href="../css/login.css" />
+  </head>
+
+  <body>
+    <main class="login-page">
+      <section class="login-card" aria-labelledby="login-title">
+        <p class="brand"> <img src="../pic/logo.png" width="30" height="30"> Key Storage </p>
+        <h1 id="login-title">Welcome back</h1>
+        <p class="intro" id="form-intro">Enter your email to continue.</p>
+
+        <form class="login-form" id="login-form" method="post">
+          <label for="email">Email address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="you@example.com"
+            required
+          />
+          <button class="signup-button" id="mode-toggle" type="button">Create an account</button>
+          <button id="submit-button" type="submit">Continue</button>
+        </form>
+      </section>
+    </main>
+    <script src="../js/login/SignUp.js" defer></script>
+    <script src="../js/login/Login.js" defer></script>
+  </body>
+</html>
